@@ -1,0 +1,6 @@
+framework module UBiddingAdUBiXAdapter {
+  umbrella header "UBiddingAdUBiXAdapter-umbrella.h"
+
+  export *
+  module * { export * }
+}

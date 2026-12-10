@@ -1,0 +1,1 @@
+void UBiddingAdUBiXAdapterLinkAnchor(void);

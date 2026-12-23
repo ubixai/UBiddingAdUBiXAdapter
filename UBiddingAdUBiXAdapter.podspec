@@ -1,7 +1,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'UBiddingAdUBiXAdapter'
-  s.version          = '2.12.3.0'
+  s.version          = '2.12.3.1'
   s.summary          = 'UBiddingAdUBiXAdapter'
   s.homepage         = 'https://www.ubixai.com/product/md'
   s.author           = { 'zhugq' => 'guoqiang.zhu@ubixai.com' }

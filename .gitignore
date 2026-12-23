@@ -1,2 +1,5 @@
 .build/
 .swiftpm/
+**/xcuserdata/
+**/UserInterfaceState.xcuserstate
+**/contents.xcworkspacedata
